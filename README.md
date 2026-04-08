@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 Arletta TOKO ELEKTRONIK
 #  Dokumentasi API — ArlettaUKT_TokoElektronik
 
@@ -299,4 +299,3 @@ Token kosong / expired → Login ulang
  Developed by: Arletta Louisa Camelia — XI RPL A
 =======
 # Login-UKT
->>>>>>> c5fd2d2d2b8041255a2b270e258fbcd82c6d19e7
